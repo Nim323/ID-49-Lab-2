@@ -1,0 +1,57 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f2f2f2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+}
+
+.images{
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 15px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+
+}
+
+.images img{
+    width: 100%;
+    border-radius: 8px;
+
+}
+
+.text{
+    margin: 10px 0 5px;
+
+}
+.text h3{
+    font-size: 20px;
+    color: black;
+}
+.price{
+    font-size: 20px;
+    font-weight: bold;
+    color: #4CAF50;
+
+}
+
+.paragraph{
+    font-size: 15px;
+    color: #666;
+    margin: 5px 0 10px;
+}
+
+button{
+    background-color: green;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    padding: 10px 20px;
+    margin-top: 10px;
+    cursor: pointer;
+}
